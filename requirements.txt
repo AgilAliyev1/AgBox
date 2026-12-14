@@ -1,0 +1,8 @@
+# AgBox scanner
+sslyze==6.3.1          # TLS checks (the paper used 6.3.1; the 7.x API is not tested)
+paramiko>=3.4          # SSH default-credential check (Q2)
+PyMySQL>=1.1           # MySQL default-credential check (Q2)
+psycopg2-binary>=2.9   # PostgreSQL default-credential check (Q2)
+
+# baselines (evaluation only)
+ssh-audit>=3.3

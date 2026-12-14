@@ -1,0 +1,1 @@
+{"allowed_range": ["192.168.56.0/24"], "ports": "1-65535", "timing": 4, "version_intensity": 7, "timeout": 5, "a_max": 3, "workers": 8, "lambda": 0.5}

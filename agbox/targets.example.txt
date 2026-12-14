@@ -1,0 +1,4 @@
+# One IP address or CIDR block per line. Every target must be inside allowed_range in profile.json.
+192.168.56.101
+192.168.56.102
+192.168.56.103

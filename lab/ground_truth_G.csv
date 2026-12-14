@@ -1,0 +1,32 @@
+host,ip,port,service,finding_id,type,level,evidence,status
+WeakBox,192.168.56.101,443,https,R3,rule,Medium,"nmap ssl-enum-ciphers 1 Dec: TLSv1.0 and TLSv1.1 accepted",confirmed
+WeakBox,192.168.56.101,443,https,R7,rule,High,"nmap ssl-enum-ciphers 1 Dec: DHE suites use dh 1024",confirmed
+WeakBox,192.168.56.101,443,https,R10,rule,Medium,"nmap ssl-cert 1 Dec: issuer = subject (O=WeakLab), self-signed; valid to 2027-11-10",confirmed
+WeakBox,192.168.56.101,443,https,R11,rule,Medium,"nmap ssl-cert 1 Dec: RSA 1024-bit key, sha1WithRSAEncryption",confirmed
+WeakBox,192.168.56.101,22,ssh,R7,rule,High,"ssh-audit 1 Dec: diffie-hellman-group1-sha1 offered (1024-bit modulus)",confirmed
+WeakBox,192.168.56.101,22,ssh,R9,rule,Medium,"ssh-audit 1 Dec: 3des-cbc and aes128-cbc ciphers, hmac-md5 MAC, ssh-rsa (SHA-1) host-key signature offered",confirmed
+MS2,192.168.56.103,25,smtp-starttls,R1,rule,Critical,"nmap sslv2 + sslscan 1 Dec: SSLv2 supported (6 SSL2 ciphers incl. EXPORT40)",confirmed
+MS2,192.168.56.103,25,smtp-starttls,R2,rule,High,"nmap ssl-enum-ciphers 1 Dec: SSLv3 accepted",confirmed
+MS2,192.168.56.103,25,smtp-starttls,R3,rule,Medium,"sslscan --starttls-smtp 1 Dec: TLSv1.0 enabled (nmap missed it)",confirmed
+MS2,192.168.56.103,25,smtp-starttls,R4,rule,High,"nmap 1 Dec: RC4_128_MD5, RC4_128_SHA, EXPORT RC4_40 offered",confirmed
+MS2,192.168.56.103,25,smtp-starttls,R5,rule,High,"nmap 1 Dec: EXPORT (DES40, RC2_40, RC4_40) and DH_anon suites offered",confirmed
+MS2,192.168.56.103,25,smtp-starttls,R6,rule,Medium,"nmap 1 Dec: 3DES_EDE_CBC suites offered",confirmed
+MS2,192.168.56.103,25,smtp-starttls,R7,rule,High,"nmap 1 Dec: DHE with dh 1024 and dh 512",confirmed
+MS2,192.168.56.103,25,smtp-starttls,R10,rule,Medium,"nmap ssl-cert 1 Dec: self-signed (issuer = subject) and expired 2010-04-16",confirmed
+MS2,192.168.56.103,25,smtp-starttls,R11,rule,Medium,"nmap ssl-cert 1 Dec: RSA 1024, sha1WithRSAEncryption",confirmed
+MS2,192.168.56.103,5432,postgresql-ssl,R2,rule,High,"nmap 1 Dec: SSLv3 accepted",confirmed
+MS2,192.168.56.103,5432,postgresql-ssl,R3,rule,Medium,"nmap 1 Dec: TLSv1.0 accepted",confirmed
+MS2,192.168.56.103,5432,postgresql-ssl,R4,rule,High,"nmap 1 Dec: RC4_128_SHA offered",confirmed
+MS2,192.168.56.103,5432,postgresql-ssl,R6,rule,Medium,"nmap 1 Dec: 3DES_EDE_CBC offered",confirmed
+MS2,192.168.56.103,5432,postgresql-ssl,R7,rule,High,"nmap 1 Dec: DHE dh 1024",confirmed
+MS2,192.168.56.103,5432,postgresql-ssl,R10,rule,Medium,"nmap ssl-cert 1 Dec: same self-signed cert, expired 2010-04-16",confirmed
+MS2,192.168.56.103,5432,postgresql-ssl,R11,rule,Medium,"nmap ssl-cert 1 Dec: RSA 1024, SHA-1 signature",confirmed
+MS2,192.168.56.103,22,ssh,R7,rule,High,"ssh-audit 1 Dec: diffie-hellman-group1-sha1 and group-exchange with 1024-bit modulus",confirmed
+MS2,192.168.56.103,22,ssh,R9,rule,Medium,"ssh-audit 1 Dec: CBC ciphers (aes*-cbc, 3des-cbc, blowfish-cbc, cast128-cbc), hmac-md5, ssh-rsa",confirmed
+MS2,192.168.56.103,21,ftp,Q1,check,Medium,"nmap ftp-anon 1 Dec: Anonymous FTP login allowed (230)",confirmed
+MS2,192.168.56.103,23,telnet,Q3,check,Medium,"nmap -sV 1 Dec: telnetd open on 23",confirmed
+MS2,192.168.56.103,22,ssh,Q2,check,Critical,"1 Dec: msfadmin/msfadmin login succeeded (id = uid 1000)",confirmed
+MS2,192.168.56.103,5432,postgresql,Q2,check,Critical,"1 Dec: postgres/postgres login succeeded (select 1)",confirmed
+MS2,192.168.56.103,3306,mysql,Q2,check,Critical,"1 Dec: root with empty password succeeded (select 1)",confirmed
+MS2,192.168.56.103,8180,http-tomcat,Q2,check,Critical,"1 Dec: tomcat/tomcat on /manager/html returned HTTP 200",confirmed
+MS2,192.168.56.103,23,telnet,Q2,check,Critical,"1 Dec: telnet login msfadmin/msfadmin succeeded (banner also prints the credentials)",confirmed

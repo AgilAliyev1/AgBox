@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# your scan targets (lab specific)
+agbox/targets.txt
+
+# generated data: every user builds their own
+agbox/snapshot/
+agbox/validation/
+agbox/tracker_cache/
+agbox/lambda_star.json
+
+# scan and evaluation outputs
+*.json
+!agbox/profile.json
+*.html
+*.log
+agbox/inv_*.txt
+agbox/G_cve.csv
+agbox/eval_*.csv
+agbox/*_unmapped.txt
+*.xml
